@@ -1,81 +1,81 @@
 timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
-1796144382115,1811,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-2,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,1025,0,551
-1796144382060,1978,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-1,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,1100,0,619
-1796144382216,1827,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-3,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,958,0,463
-1796144382413,1830,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-5,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,943,0,451
-1796144382611,1676,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-7,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,877,0,407
-1796144382315,2022,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-4,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,936,0,446
-1796144382513,1884,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-6,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,882,0,408
-1796144382812,1749,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-9,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,909,0,427
-1796144382912,1655,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-10,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,866,0,403
-1796144382713,2058,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-8,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,875,0,402
-1796144414070,1248,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-3,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,729,0,406
-1796144413958,1371,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-2,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,787,0,449
-1796144414066,1546,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-1,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,945,0,407
-1796144414270,1367,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-5,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,796,0,446
-1796144414365,1352,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-4,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,776,0,440
-1796144414315,1480,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-7,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,909,0,386
-1796144414589,1367,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-9,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,795,0,445
-1796144414595,1367,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-10,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,790,0,445
-1796144414798,1249,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-8,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,728,0,407
-1796144414425,1689,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-6,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,1117,0,386
-1796144419304,1797,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-2,text,true,,458164,596,10,10,https://www.patanjaliayurved.net/,846,0,385
-1796144419293,1809,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-3,text,true,,458164,596,10,10,https://www.patanjaliayurved.net/,854,0,388
-1796144419692,1859,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-4,text,true,,458164,596,10,10,https://www.patanjaliayurved.net/,872,0,400
-1796144419612,1956,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-5,text,true,,458164,596,10,10,https://www.patanjaliayurved.net/,906,0,426
-1796144419587,2059,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-1,text,true,,458164,596,10,10,https://www.patanjaliayurved.net/,874,0,400
-1796144419770,2090,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-7,text,true,,458164,596,10,10,https://www.patanjaliayurved.net/,888,0,407
-1796144420023,1885,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-8,text,true,,458164,596,10,10,https://www.patanjaliayurved.net/,885,0,405
-1796144420089,1856,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-6,text,true,,458164,596,10,10,https://www.patanjaliayurved.net/,871,0,401
-1796144419937,2067,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-10,text,true,,458164,596,10,10,https://www.patanjaliayurved.net/,875,0,405
-1796144419932,2267,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-9,text,true,,458164,596,10,10,https://www.patanjaliayurved.net/,941,0,445
-1796144430541,1830,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-2,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,842,0,400
-1796144430541,2033,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-3,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,1046,0,400
-1796144430991,1635,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-4,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,846,0,399
-1796144431007,1786,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-5,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,907,0,444
-1796144431085,1843,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-1,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,851,0,403
-1796144431299,1776,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-7,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,825,0,386
-1796144431347,1730,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-8,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,887,0,427
-1796144431384,1836,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-6,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,842,0,402
-1796144431443,1836,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-10,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,843,0,403
-1796144431639,1771,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-9,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,903,0,439
-1796144437229,1734,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-2,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,860,0,443
-1796144437483,1573,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-4,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,857,0,442
-1796144437431,1754,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-3,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,873,0,446
-1796144437650,1588,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-5,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,800,0,400
-1796144437932,1574,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-7,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,864,0,442
-1796144437934,1575,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-8,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,864,0,441
-1796144438078,1586,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-6,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,798,0,399
-1796144438136,1539,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-10,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,778,0,386
-1796144437786,1921,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-1,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,779,0,386
-1796144438267,1449,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-9,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,813,0,407
-1796144443849,1309,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-2,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,757,0,427
-1796144443941,1310,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-4,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,760,0,427
-1796144444124,1234,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-5,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,724,0,401
-1796144444071,1371,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-3,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,791,0,446
-1796144444394,1305,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-8,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,754,0,424
-1796144444391,1365,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-7,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,786,0,445
-1796144444550,1307,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-6,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,757,0,426
-1796144444560,1370,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-10,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,792,0,449
-1796144444601,1365,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-9,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,786,0,444
-1796144444592,1659,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-1,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,998,0,447
-1796144451350,1380,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-2,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,778,0,387
-1796144382114,11232,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-2,,true,,1826744,4267,10,10,null,5895,59383,3042
-1796144451444,1444,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-4,text,true,,219774,661,9,9,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,804,0,405
-1796144382314,11195,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-4,,true,,1826744,4267,9,9,null,5851,59379,2959
-1796144451634,1436,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-3,text,true,,219774,661,8,8,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,802,0,403
-1796144382215,11478,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-3,,true,,1826744,4267,8,8,null,6053,59377,2952
-1796144451550,1750,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-5,text,true,,219774,661,7,7,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,910,0,426
-1796144382412,11511,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-5,,true,,1826744,4267,7,7,null,5986,59377,2994
-1796144451949,1377,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-7,text,true,,219774,661,6,6,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,780,0,386
-1796144382610,11338,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-7,,true,,1826744,4267,6,6,null,5929,59378,2859
-1796144452050,1377,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-6,text,true,,219774,661,5,5,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,774,0,385
-1796144382512,11535,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-6,,true,,1826744,4267,5,5,null,6041,59380,2807
-1796144451892,1736,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-8,text,true,,219774,661,4,4,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,855,0,444
-1796144382712,11538,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-8,,true,,1826744,4267,4,4,null,5848,59378,2950
-1796144452122,1514,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-10,text,true,,219774,661,3,3,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,836,0,424
-1796144382911,11348,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-10,,true,,1826744,4267,3,3,null,5780,59378,2915
-1796144452158,1515,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-9,text,true,,219774,661,2,2,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,832,0,425
-1796144382810,11483,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-9,,true,,1826744,4267,2,2,null,5979,59381,3032
-1796144452443,1376,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-1,text,true,,219774,661,1,1,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,769,0,385
-1796144382021,12382,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-1,,true,,1826744,4267,1,1,null,6316,59417,3047
+1796249762976,2104,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-1,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,1325,0,790
+1796249763308,1991,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-5,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,1138,0,591
+1796249763013,2286,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-2,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,1288,0,752
+1796249763208,2117,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-4,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,1092,0,558
+1796249763110,2228,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-3,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,1190,0,655
+1796249763408,1996,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-6,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,1013,0,505
+1796249763508,1917,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-7,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,1097,0,556
+1796249763707,1830,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-9,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,1052,0,525
+1796249763610,1996,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-8,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,1012,0,503
+1796249763808,2105,https://www.patanjaliayurved.net/search/aluvera,200,OK,Thread Group 1-10,text,true,,412847,518,10,10,https://www.patanjaliayurved.net/search/aluvera,1057,0,533
+1796249795112,1738,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-1,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,932,0,547
+1796249795432,1519,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-6,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,821,0,470
+1796249795365,1603,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-3,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,864,0,500
+1796249795352,1679,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-4,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,902,0,525
+1796249795327,1763,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-5,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,941,0,554
+1796249795453,1712,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-7,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,918,0,535
+1796249795327,1840,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-2,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,983,0,579
+1796249795633,1688,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-8,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,905,0,528
+1796249795564,1842,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-9,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,985,0,579
+1796249795940,1859,https://www.patanjaliayurved.net/checkout,200,OK,Thread Group 1-10,text,true,,109345,604,10,10,https://www.patanjaliayurved.net/checkout,991,0,585
+1796249800943,2345,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-3,text,true,,458250,596,10,10,https://www.patanjaliayurved.net/,1047,0,524
+1796249800825,2468,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-1,text,true,,458250,596,10,10,https://www.patanjaliayurved.net/,1096,0,556
+1796249800926,2490,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-6,text,true,,458250,596,10,10,https://www.patanjaliayurved.net/,1113,0,557
+1796249801064,2395,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-5,text,true,,458250,596,10,10,https://www.patanjaliayurved.net/,1073,0,534
+1796249801006,2588,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-4,text,true,,458250,596,10,10,https://www.patanjaliayurved.net/,1148,0,581
+1796249801142,2516,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-2,text,true,,458250,596,10,10,https://www.patanjaliayurved.net/,1115,0,566
+1796249801140,2568,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-7,text,true,,458250,596,10,10,https://www.patanjaliayurved.net/,1136,0,579
+1796249801381,2361,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-9,text,true,,458250,596,10,10,https://www.patanjaliayurved.net/,1053,0,529
+1796249801296,2559,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-8,text,true,,458250,596,10,10,https://www.patanjaliayurved.net/,1132,0,576
+1796249801774,2456,https://www.patanjaliayurved.net/,200,OK,Thread Group 1-10,text,true,,458250,596,10,10,https://www.patanjaliayurved.net/,1091,0,550
+1796249812732,2089,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-1,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,1039,0,531
+1796249812728,2099,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-3,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,1043,0,536
+1796249812898,1932,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-5,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,966,0,488
+1796249812855,2102,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-6,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,1015,0,520
+1796249813182,2032,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-9,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,1012,0,516
+1796249813034,2244,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-4,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,1103,0,577
+1796249813098,2194,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-2,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,1083,0,561
+1796249813148,2181,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-7,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,1073,0,559
+1796249813295,2091,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-8,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,1036,0,535
+1796249813670,2150,https://www.patanjaliayurved.net/category/paridhan/236,200,OK,Thread Group 1-10,text,true,,299335,617,10,10,https://www.patanjaliayurved.net/category/paridhan/236,1066,0,554
+1796249819679,1753,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-1,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,938,0,493
+1796249819687,2004,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-5,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,972,0,521
+1796249819815,1904,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-6,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,998,0,536
+1796249819684,2052,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-3,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,994,0,534
+1796249820243,1897,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-8,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,929,0,488
+1796249820135,2033,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-4,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,987,0,527
+1796249820071,2166,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-9,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,1044,0,567
+1796249820186,2065,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-7,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,1001,0,537
+1796249820149,2125,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-2,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,1028,0,554
+1796249820677,2085,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-10,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,1011,0,542
+1796249826318,1458,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-1,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,828,0,476
+1796249826576,1655,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-5,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,936,0,542
+1796249826621,1701,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-3,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,951,0,557
+1796249826604,1787,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-6,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,990,0,585
+1796249827025,1635,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-8,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,917,0,535
+1796249827053,1625,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-4,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,913,0,531
+1796249827159,1528,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-2,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,869,0,502
+1796249827122,1633,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-9,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,915,0,534
+1796249827136,1695,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-7,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,945,0,554
+1796249827647,1617,https://www.patanjaliayurved.net/customer/login,200,OK,Thread Group 1-10,text,true,,107505,610,10,10,https://www.patanjaliayurved.net/customer/login,907,0,529
+1796249833967,2048,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-1,text,true,,219774,661,10,10,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,990,0,535
+1796249762920,13658,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-1,,true,,1826830,4267,10,10,null,7148,59438,3928
+1796249834422,1904,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-5,text,true,,219774,661,9,9,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,930,0,493
+1796249763307,13644,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-5,,true,,1826830,4267,9,9,null,6956,59375,3723
+1796249834513,1835,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-3,text,true,,219774,661,8,8,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,966,0,516
+1796249763109,13863,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-3,,true,,1826830,4267,8,8,null,7055,59375,3822
+1796249834582,2148,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-6,text,true,,219774,661,7,7,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,1034,0,561
+1796249763407,13946,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-6,,true,,1826830,4267,7,7,null,6984,59376,3734
+1796249834852,1986,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-8,text,true,,219774,661,6,6,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,967,0,515
+1796249763609,13852,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-8,,true,,1826830,4267,6,6,null,6898,59377,3680
+1796249834946,1945,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-9,text,true,,219774,661,5,5,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,948,0,503
+1796249763706,13809,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-9,,true,,1826830,4267,5,5,null,7009,59375,3753
+1796249834878,2034,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-2,text,true,,219774,661,4,4,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,987,0,528
+1796249763013,14523,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-2,,true,,1826830,4267,4,4,null,7353,59375,4042
+1796249834869,2150,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-4,text,true,,219774,661,3,3,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,1037,0,560
+1796249763208,14436,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-4,,true,,1826830,4267,3,3,null,7182,59374,3859
+1796249835022,2178,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-7,text,true,,219774,661,2,2,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,1045,0,571
+1796249763507,14316,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-7,,true,,1826830,4267,2,2,null,7215,59376,3891
+1796249835455,2039,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,200,OK,Thread Group 1-10,text,true,,219774,661,1,1,https://www.patanjaliayurved.net/product/paridhan/spiritual/vignharta-kvach-paudjwkkvs1915158/3610,991,0,529
+1796249763807,14311,Test,200,"Number of samples in transaction : 7, number of failing samples : 0",Thread Group 1-10,,true,,1826830,4267,1,1,null,7114,59376,3822
